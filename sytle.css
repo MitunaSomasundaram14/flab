@@ -1,0 +1,20 @@
+body{
+    background-color:grey;
+    front-family:arial,sans-seriff;
+}
+
+.menu-section{
+    background-color:lightblue;
+    padding:30px;
+    width:80px;
+}
+ .list-section{
+     background-color:pink;
+     padding:50px;
+     width:30px;
+}
+  .table-section{
+     background-color:lightgreen;
+     padding:80px;
+     width:40px;
+}
